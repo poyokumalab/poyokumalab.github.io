@@ -1,0 +1,238 @@
+.project-heading {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 60px;
+  align-items: end;
+  padding-block: 35px 54px;
+}
+.project-heading .eyebrow {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.project-heading h1 {
+  font-size: clamp(37px, 4.3vw, 65px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.05em;
+}
+.project-lead {
+  font-size: clamp(20px, 2.1vw, 28px);
+  font-weight: 500;
+  line-height: 1.7;
+}
+.project-category {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.045em;
+  margin-top: 20px;
+}
+.project-cover {
+  background: #edf0f3;
+  padding: clamp(25px, 5vw, 70px);
+}
+.project-cover .case-visual {
+  max-width: 950px;
+  margin-inline: auto;
+}
+.project-cover .browser-frame {
+  border: 1px solid #d8dde4;
+  box-shadow: 0 16px 30px #18213114;
+}
+.project-cover .browser-bar {
+  font-size: 12px;
+  height: 37px;
+  background: #fff;
+}
+.case-visual-label {
+  display: block;
+  margin-top: 20px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.project-cover-aiwa {
+  background: #f8f1f3;
+}
+.project-cover .clinic-name {
+  font-size: clamp(14px, 1.5vw, 22px);
+}
+.project-cover .clinic-copy {
+  font-size: clamp(28px, 3.2vw, 49px);
+}
+.project-overview {
+  display: grid;
+  grid-template-columns: 0.9fr 1.3fr;
+  gap: 80px;
+}
+.project-overview .eyebrow {
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+.studio-site .project-overview h2 {
+  font-size: 28px;
+}
+.project-summary {
+  font-size: 18px;
+  line-height: 2;
+}
+.project-facts {
+  margin: 30px 0 24px;
+  font-size: 14px;
+}
+.project-facts > div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 25px;
+  border-top: 1px solid var(--line);
+  padding-block: 17px;
+}
+.project-facts dt {
+  color: var(--muted);
+}
+.project-facts dd {
+  margin: 0;
+}
+.project-points {
+  padding-bottom: 45px;
+}
+.project-point {
+  display: grid;
+  grid-template-columns: 65px 0.95fr 1.3fr;
+  gap: 35px;
+  border-top: 1px solid var(--line);
+  padding-block: 38px;
+}
+.point-number {
+  font-size: 14px;
+  color: var(--blue);
+  padding-top: 5px;
+}
+.studio-site .project-point h2 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.project-point > p {
+  color: var(--muted);
+  font-size: 16px;
+  padding-top: 4px;
+}
+.project-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding-block: 35px 70px;
+}
+.project-pagination > a:last-child {
+  text-align: right;
+}
+.project-pagination small {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.project-pagination > a:last-child > span {
+  display: inline-flex;
+  justify-content: space-between;
+  gap: 25px;
+  font-size: 19px;
+}
+.project-pagination b {
+  font-size: 24px;
+  font-weight: 400;
+}
+.project-pagination > a:last-child:hover {
+  color: var(--blue);
+}
+.studio-site .contact-section .text-link {
+  color: #e8ecf4;
+}
+@media (max-width: 850px) {
+  .project-heading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 24px 35px;
+  }
+  .project-heading h1 {
+    font-size: 47px;
+  }
+  .project-category {
+    margin-top: 15px;
+  }
+  .project-overview {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .project-point {
+    grid-template-columns: 35px 1fr;
+    gap: 18px;
+  }
+  .project-point > p {
+    grid-column: 2;
+  }
+  .project-summary {
+    font-size: 17px;
+  }
+}
+@media (max-width: 560px) {
+  .project-heading h1 {
+    font-size: clamp(30px, 7.5vw, 41px);
+  }
+  .project-heading .eyebrow {
+    margin-bottom: 13px;
+  }
+  .project-lead {
+    font-size: 21px;
+  }
+  .project-cover {
+    padding: 19px;
+    margin-inline: -8px;
+  }
+  .project-cover .browser-bar {
+    padding-inline: 9px;
+    height: 29px;
+  }
+  .project-cover .clinic-preview {
+    aspect-ratio: 1.5;
+  }
+  .project-cover .clinic-copy {
+    font-size: clamp(17px, 5.6vw, 21px);
+  }
+  .project-cover .clinic-name {
+    font-size: 12px;
+  }
+  .case-visual-label {
+    font-size: 12px;
+    letter-spacing: 0;
+    margin-top: 12px;
+  }
+  .project-facts > div {
+    grid-template-columns: 78px 1fr;
+    gap: 17px;
+  }
+  .project-point {
+    grid-template-columns: 25px 1fr;
+    gap: 12px;
+    padding-block: 28px;
+  }
+  .studio-site .project-point h2 {
+    font-size: 23px;
+  }
+  .project-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 50px;
+  }
+  .project-pagination > a:last-child {
+    text-align: left;
+    width: 100%;
+  }
+  .project-pagination > a:last-child > span {
+    width: 100%;
+    font-size: 17px;
+  }
+}

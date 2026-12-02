@@ -1,0 +1,89 @@
+/* An open, light canvas between the dark studio sections. */
+.paper-surface {
+  --paper-edge: max(var(--gutter), calc((100% - var(--max)) / 2));
+  --paper-glow: #7e91d914;
+  --paper-art-position: right -190px top -210px;
+  --paper-art-size: 820px;
+  --paper-art-opacity: 0.6;
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse 620px 410px at 100% 0,
+      var(--paper-glow),
+      transparent 80%
+    ),
+    radial-gradient(ellipse 340px 520px at 0 75%, #a6bcbb0a, transparent 80%),
+    #fff;
+}
+.paper-surface::before,
+.paper-surface::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+}
+.paper-surface::before {
+  background-image:
+    linear-gradient(#c7d0df55, #c7d0df00 340px),
+    linear-gradient(#c7d0df55, #c7d0df00 340px);
+  background-size: 1px 100%;
+  background-position:
+    var(--paper-edge) 0,
+    calc(100% - var(--paper-edge)) 0;
+  background-repeat: no-repeat;
+}
+.paper-surface::after {
+  background: url("assets/paper-orbits.svg") var(--paper-art-position) /
+    var(--paper-art-size) auto no-repeat;
+  opacity: var(--paper-art-opacity);
+}
+.paper-surface--quiet {
+  --paper-art-position: left -300px bottom -290px;
+  --paper-art-size: 720px;
+  --paper-art-opacity: 0.45;
+  background:
+    radial-gradient(
+      ellipse 540px 500px at 0 100%,
+      var(--paper-glow),
+      transparent 80%
+    ),
+    #fff;
+}
+.paper-surface--quiet::before {
+  background-image:
+    linear-gradient(#c7d0df00, #c7d0df38), linear-gradient(#c7d0df00, #c7d0df38);
+}
+.app-site .paper-surface {
+  --paper-glow: #8ab9a216;
+}
+@media (max-width: 850px) {
+  .paper-surface {
+    --paper-art-position: right -250px top -195px;
+    --paper-art-size: 650px;
+    --paper-art-opacity: 0.45;
+  }
+  .paper-surface--quiet {
+    --paper-art-position: left -360px bottom -220px;
+  }
+}
+@media (max-width: 560px) {
+  .paper-surface {
+    --paper-art-position: right -280px top -125px;
+    --paper-art-size: 540px;
+    --paper-art-opacity: 0.38;
+  }
+  .paper-surface--quiet {
+    --paper-art-position: left -360px bottom -195px;
+  }
+  .paper-surface::before {
+    display: none;
+  }
+}
+@media (forced-colors: active) {
+  .paper-surface::before,
+  .paper-surface::after {
+    display: none;
+  }
+}

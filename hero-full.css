@@ -1,0 +1,131 @@
+/* Carry the accepted scene across the opening, below the white navigation. */
+.studio-site :is(.home-hero, .web-hero) {
+  --hero-light: #f4f6fa;
+  --hero-muted: #b1bac8;
+  --hero-accent: #b4c3fa;
+  color: var(--hero-light);
+  background:
+    radial-gradient(
+      ellipse at 90% 24%,
+      #303949 0,
+      #20262f 26%,
+      transparent 65%
+    ),
+    linear-gradient(125deg, #151719, #101214 62%, #1b2027);
+}
+.studio-site :is(.home-hero, .web-hero)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: auto;
+  aspect-ratio: auto;
+  border: 0;
+  border-radius: 0;
+  background-image: radial-gradient(#fff 0.5px, transparent 0.8px);
+  background-size: 4px 4px;
+  opacity: 0.045;
+  pointer-events: none;
+}
+.app-site .web-hero {
+  --hero-accent: #bee4d2;
+  background:
+    radial-gradient(
+      ellipse at 90% 24%,
+      #2d3b38 0,
+      #1e2927 26%,
+      transparent 65%
+    ),
+    linear-gradient(125deg, #151719, #101614 62%, #1b2723);
+}
+.studio-site :is(.home-hero, .web-hero) .hero-scene {
+  background: transparent;
+  box-shadow: none;
+}
+.studio-site :is(.home-hero, .web-hero) .hero-scene::before {
+  display: none;
+}
+.studio-site :is(.home-hero, .web-hero) .button-blue {
+  background: var(--hero-light);
+  border-color: var(--hero-light);
+  color: #17191c;
+}
+.studio-site :is(.home-hero, .web-hero) .button-blue:hover {
+  background: var(--hero-accent);
+  border-color: var(--hero-accent);
+}
+.studio-site :is(.home-hero, .web-hero) .text-link {
+  color: var(--hero-light);
+  border-color: #ffffff40;
+}
+.studio-site :is(.home-hero, .web-hero) .text-link:hover {
+  color: var(--hero-accent);
+  border-color: var(--hero-accent);
+}
+.home-hero .studio-kicker,
+.home-hero .studio-intro-copy > p,
+.home-hero .studio-scroll,
+.web-hero .breadcrumb,
+.web-hero .web-hero-copy .eyebrow,
+.web-hero .web-hero-description,
+.web-hero .web-keywords {
+  color: var(--hero-muted);
+}
+.home-hero .studio-kicker > span:first-child::before,
+.web-hero .web-keywords > span::before {
+  color: var(--hero-accent);
+}
+.home-hero .studio-kicker > span:first-child::before {
+  background: var(--hero-accent);
+}
+.home-hero .studio-scroll a {
+  color: var(--hero-light);
+}
+.home-hero .studio-scroll a:hover,
+.web-hero .breadcrumb a:hover {
+  color: var(--hero-accent);
+}
+.home-hero .studio-intro {
+  padding-bottom: 30px;
+}
+.home-hero .studio-stage {
+  padding-inline: 0;
+}
+.home-hero .stage-footer {
+  border-top-color: #ffffff26;
+}
+.web-hero .web-keywords {
+  border-color: #ffffff26;
+}
+.web-hero .web-hero-grid {
+  padding-block: 26px 42px;
+}
+.web-hero .web-type-panel {
+  padding-right: 0;
+}
+@media (max-width: 850px) {
+  .home-hero .studio-intro {
+    padding-bottom: 24px;
+  }
+}
+@media (max-width: 650px) {
+  .home-hero .studio-stage {
+    margin-inline: 0;
+  }
+  .web-hero .web-hero-grid {
+    padding-block: 14px 25px;
+    gap: 24px;
+  }
+  .web-hero .web-type-panel {
+    padding-inline: 0;
+  }
+}
+@media (forced-colors: active) {
+  .studio-site :is(.home-hero, .web-hero) {
+    color: CanvasText;
+    background: Canvas;
+  }
+  .studio-site :is(.home-hero, .web-hero)::before {
+    display: none;
+  }
+}

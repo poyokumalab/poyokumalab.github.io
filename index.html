@@ -1,215 +1,642 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Poyokuma-Lab | スマートフォンアプリ開発</title>
-  <meta name="description" content="Poyokuma-Labは、使いやすさとデザインにこだわったスマートフォンアプリを企画・開発しています。">
-  <meta name="keywords" content="Poyokuma-Lab, Poyokuma Lab, ポヨクマラボ, ポヨクマ, スマートフォンアプリ開発, アプリ開発">
-  <link rel="canonical" href="https://poyokumalab.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Poyokuma-Lab">
-  <meta property="og:title" content="Poyokuma-Lab | スマートフォンアプリ開発">
-  <meta property="og:description" content="Poyokuma-Labは、使いやすさとデザインにこだわったスマートフォンアプリを企画・開発しています。">
-  <meta property="og:url" content="https://poyokumalab.com/">
-  <meta property="og:image" content="https://poyokumalab.com/logo.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Poyokuma-Lab | スマートフォンアプリ開発">
-  <meta name="twitter:description" content="Poyokuma-Labは、使いやすさとデザインにこだわったスマートフォンアプリを企画・開発しています。">
-  <meta name="twitter:image" content="https://poyokumalab.com/logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Poyokuma-Lab",
-    "alternateName": [
-      "Poyokuma Lab",
-      "ポヨクマラボ",
-      "ポヨクマ"
-    ],
-    "url": "https://poyokumalab.com/",
-    "logo": "https://poyokumalab.com/logo.png",
-    "description": "Poyokuma-Labは、スマートフォンアプリの企画・設計・開発を行う個人事業です。"
-  }
-  </script>
-</head>
-<body>
-  <!-- Header -->
-  <header class="header" id="header">
-    <div class="container header__inner">
-      <a href="#" class="header__logo">
-        <img src="logo.png" alt="Poyokuma-Lab" class="header__logo-img">
-      </a>
-      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
-        <span></span>
-        <span></span>
-        <span></span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PoyokumaLab | Web制作・アプリ・ゲーム開発</title>
+    <meta
+      name="description"
+      content="ホームページ制作・アプリ開発・ゲーム開発・ECサイト制作・システム開発のPoyokumaLab。月額制のホームページ制作サービス「ページテーラー」と、自社アプリ「雀ラボ」の開発・運営も行っています。"
+    />
+    <link rel="canonical" href="https://poyokumalab.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PoyokumaLab" />
+    <meta
+      property="og:title"
+      content="PoyokumaLab | Web制作・アプリ・ゲーム開発"
+    />
+    <meta
+      property="og:description"
+      content="ホームページ制作・アプリ開発・ゲーム開発・ECサイト制作・システム開発のPoyokumaLab。月額制のホームページ制作サービス「ページテーラー」と、自社アプリ「雀ラボ」の開発・運営も行っています。"
+    />
+    <meta property="og:url" content="https://poyokumalab.com/" />
+    <meta property="og:image" content="https://poyokumalab.com/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="PoyokumaLab | Web制作・アプリ・ゲーム開発"
+    />
+    <meta
+      name="twitter:description"
+      content="ホームページ制作・アプリ開発・ゲーム開発・ECサイト制作・システム開発のPoyokumaLab。月額制のホームページ制作サービス「ページテーラー」と、自社アプリ「雀ラボ」の開発・運営も行っています。"
+    />
+    <meta name="twitter:image" content="https://poyokumalab.com/logo.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20261202-1" />
+    <link rel="stylesheet" href="studio.css?v=20261202-1" />
+    <link rel="stylesheet" href="home.css?v=20261202-1" />
+    <link rel="stylesheet" href="scene.css?v=20260925-1" />
+    <link rel="stylesheet" href="paper.css?v=20260925-1" />
+    <link rel="stylesheet" href="hero-full.css?v=20260925-1" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://poyokumalab.com/#organization",
+            "name": "PoyokumaLab",
+            "alternateName": ["Poyokuma-Lab", "ポヨクマラボ"],
+            "url": "https://poyokumalab.com/",
+            "email": "support@poyokumalab.com",
+            "description": "ホームページ制作、アプリ開発、ゲーム開発、ECサイト制作、システム開発を手がける開発スタジオ。",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "PoyokumaLabの事業内容",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "ホームページ制作",
+                    "alternateName": "ページテーラー",
+                    "url": "https://pagetailor.jp/",
+                    "provider": {
+                      "@id": "https://poyokumalab.com/#organization"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "アプリ開発",
+                    "url": "https://poyokumalab.com/app/",
+                    "provider": {
+                      "@id": "https://poyokumalab.com/#organization"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "ゲーム開発",
+                    "url": "https://poyokumalab.com/game/",
+                    "description": "現在ゲームを開発中です。Coming Soon。",
+                    "provider": {
+                      "@id": "https://poyokumalab.com/#organization"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "ECサイト制作",
+                    "url": "https://poyokumalab.com/#service-ecommerce",
+                    "provider": {
+                      "@id": "https://poyokumalab.com/#organization"
+                    }
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "システム開発",
+                    "url": "https://poyokumalab.com/#service-system",
+                    "provider": {
+                      "@id": "https://poyokumalab.com/#organization"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://poyokumalab.com/#website",
+            "name": "PoyokumaLab",
+            "alternateName": "ポヨクマラボ",
+            "url": "https://poyokumalab.com/",
+            "inLanguage": "ja",
+            "publisher": {
+              "@id": "https://poyokumalab.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://poyokumalab.com/#webpage",
+            "url": "https://poyokumalab.com/",
+            "name": "PoyokumaLab | Web制作・アプリ・ゲーム開発",
+            "description": "ホームページ制作・アプリ開発・ゲーム開発・ECサイト制作・システム開発のPoyokumaLab。月額制のホームページ制作サービス「ページテーラー」と、自社アプリ「雀ラボ」の開発・運営も行っています。",
+            "inLanguage": "ja",
+            "isPartOf": {
+              "@id": "https://poyokumalab.com/#website"
+            },
+            "publisher": {
+              "@id": "https://poyokumalab.com/#organization"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body
+    class="studio-site"
+    data-page="home"
+    data-desktop-nav-query="(min-width: 1101px)"
+  >
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="PoyokumaLab ホーム"
+        ><img src="logo.png" alt="PoyokumaLab" width="434" height="80"
+      /></a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        aria-label="メニューを開く"
+      >
+        <span></span><span></span>
       </button>
-      <nav class="nav" id="nav">
-        <a href="#about" class="nav__link">About</a>
-        <a href="#service" class="nav__link">Service</a>
-        <a href="#product" class="nav__link">Product</a>
-        <a href="#philosophy" class="nav__link">Philosophy</a>
-        <a href="#contact" class="nav__link">Contact</a>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#works">制作実績</a
+        ><a href="#service-website">ホームページ制作</a
+        ><a href="#service-app">アプリ開発</a
+        ><a href="#service-game">ゲーム開発</a
+        ><a href="#service-ecommerce">ECサイト制作</a
+        ><a href="#service-system">システム開発</a><a href="#about">ABOUT</a
+        ><a class="nav-contact" href="#contact">相談する</a>
       </nav>
-    </div>
-  </header>
+    </header>
+    <main id="main">
+      <section class="home-hero">
+        <div class="container">
+          <div class="studio-kicker">
+            <span>POYOKUMALAB — DIGITAL STUDIO</span><span>DESIGN & CODE</span>
+          </div>
+          <div class="studio-intro">
+            <h1>アイデアを、<br />使えるかたちに。</h1>
+            <div class="studio-intro-copy">
+              <p>
+                <span class="phrase">ホームページ、アプリ、ゲーム、</span
+                ><span class="phrase">EC、業務システム。</span><br /><span
+                  class="phrase"
+                  >見た目と仕組みを、</span
+                ><span class="phrase">ともに設計する</span
+                ><br class="desktop-break" /><span class="phrase"
+                  >開発スタジオです。</span
+                >
+              </p>
+              <div class="actions">
+                <a class="button button-blue" href="#services"
+                  >できることを見る </a
+                ><a class="text-link" href="#contact">相談する </a>
+              </div>
+            </div>
+          </div>
+          <div
+            class="studio-stage hero-scene"
+            data-brand-scene
+            data-scene-kind="studio"
+            aria-hidden="true"
+          >
+            <div class="brand-playground">
+              <svg
+                class="scene-connections"
+                viewBox="0 0 1000 500"
+                preserveAspectRatio="none"
+                focusable="false"
+              >
+                <path
+                  class="scene-route"
+                  data-scene-route="browser"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 760 320, 740 260"
+                  style="--route-delay: 0.3s"
+                />
+                <path
+                  class="scene-signal"
+                  data-scene-route="browser"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 760 320, 740 260"
+                  style="--signal-delay: 2.2s"
+                />
+                <path
+                  class="scene-route"
+                  data-scene-route="phone"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 580 320, 560 260"
+                  style="--route-delay: 0.5s"
+                />
+                <path
+                  class="scene-signal"
+                  data-scene-route="phone"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 580 320, 560 260"
+                  style="--signal-delay: 3.8s"
+                />
+                <path
+                  class="scene-route"
+                  data-scene-route="module"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 400 320, 380 260"
+                  style="--route-delay: 0.7s"
+                />
+                <path
+                  class="scene-signal"
+                  data-scene-route="module"
+                  pathLength="1"
+                  d="M 910 410 C 710 410, 400 320, 380 260"
+                  style="--signal-delay: 5.4s"
+                />
+              </svg>
+              <div
+                class="scene-frame scene-browser"
+                style="--frame-delay: 1.25s"
+              >
+                <span class="scene-browser-bar"><i></i><i></i><i></i></span
+                ><span class="scene-browser-layout"><i></i><i></i><i></i></span
+                ><span class="scene-port" data-scene-target="browser"></span>
+              </div>
+              <div class="scene-frame scene-phone" style="--frame-delay: 1.55s">
+                <span class="scene-phone-layout"></span
+                ><span class="scene-port" data-scene-target="phone"></span>
+              </div>
+              <div
+                class="scene-frame scene-module"
+                style="--frame-delay: 1.85s"
+              >
+                <span class="scene-port" data-scene-target="module"></span>
+              </div>
+              <span class="scene-origin"
+                ><span class="logo-bear"
+                  ><img src="logo.png" alt="" width="434" height="80" /></span
+                ><span class="scene-origin-port" data-scene-origin></span
+              ></span>
+            </div>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero__bg"></div>
-    <div class="container hero__inner">
-      <p class="hero__sub">Smartphone App Development</p>
-      <h1 class="hero__title">アイデアを、<br>手のひらに。</h1>
-      <p class="hero__desc">Poyokuma-Labは、日常をちょっと便利に、ちょっと楽しくする<br class="pc-only">スマートフォンアプリを企画・開発しています。</p>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section" id="about">
-    <div class="container">
-      <p class="section__label">About</p>
-      <h2 class="section__title">Poyokuma-Labについて</h2>
-      <div class="about__grid">
-        <div class="about__text">
-          <p>Poyokuma-Lab（ポヨクマラボ）は、スマートフォンアプリの企画・設計・開発を行う個人事業です。</p>
-          <p>「使う人の目線」を大切にしながら、シンプルで直感的なアプリづくりを心がけています。個人だからこそできる、きめ細やかな開発と柔軟な対応が強みです。</p>
+            <div class="stage-type">
+              <span>DESIGN &</span><span>DEVELOPMENT</span>
+            </div>
+            <div class="stage-footer">
+              <span>WEB / APP / GAME / E-COMMERCE / SYSTEM</span>
+              <div class="stage-signature">
+                <span>BUILT WITH<br />CHARACTER.</span>
+              </div>
+            </div>
+          </div>
+          <div class="studio-scroll">
+            <span
+              ><span class="phrase">見た目から、</span
+              ><span class="phrase">使い心地まで。</span></span
+            ><a href="#works">制作実績を見る </a>
+          </div>
         </div>
-        <div class="about__info">
-          <table class="info-table">
-            <tr>
-              <th>屋号</th>
-              <td>Poyokuma-Lab</td>
-            </tr>
-            <tr>
-              <th>事業形態</th>
-              <td>個人事業</td>
-            </tr>
-            <tr>
-              <th>事業内容</th>
-              <td>スマートフォンアプリの企画・開発・運営</td>
-            </tr>
-          </table>
-        </div>
+      </section>
+      <div class="paper-surface">
+        <section class="section container" id="works">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">01 / SELECTED WORK</p>
+              <h2>制作実績</h2>
+            </div>
+            <p class="section-intro">
+              事業の魅力を届けるWebサイトから、<br />日々の体験を変えるアプリまで。
+            </p>
+          </div>
+          <section class="work-category" aria-labelledby="website-work-title">
+            <div class="work-category-heading reveal">
+              <h3 id="website-work-title">ホームページ制作</h3>
+              <span class="work-category-label">WEB DESIGN & DEVELOPMENT</span>
+            </div>
+            <div class="work-grid">
+              <a class="work-card reveal" href="works/tra-kyoto/"
+                ><div class="work-visual work-visual-tra">
+                  <div class="tra-preview">
+                    <img
+                      class="tra-photo"
+                      src="assets/tra-kyoto.jpg"
+                      alt="TRA京都 Webサイトのメインビジュアル"
+                      width="1600"
+                      height="738"
+                      loading="lazy"
+                    /><img
+                      class="tra-logo"
+                      src="assets/tra-logo.png"
+                      alt="Rocket Bunny"
+                      width="386"
+                      height="132"
+                      loading="lazy"
+                    />
+                  </div>
+                  <span class="visual-arrow" aria-hidden="true">↗</span>
+                </div>
+                <div class="work-meta">
+                  <span>ホームページ制作 / 管理画面</span
+                  ><span class="project-status">公開済み</span>
+                </div>
+                <h4>TRA京都 <span aria-hidden="true">↗</span></h4>
+                <p>
+                  <span class="phrase">シンプルな見た目に、</span
+                  ><span class="phrase">自由に更新できる仕組みを。</span>
+                </p></a
+              >
+              <a class="work-card reveal" href="works/aiwa-ladies-ibaraki/"
+                ><div class="work-visual">
+                  <div class="clinic-preview">
+                    <img
+                      src="assets/aiwa-floral.jpg"
+                      alt=""
+                      width="1536"
+                      height="1024"
+                      loading="lazy"
+                    /><span class="clinic-name"
+                      >愛和レディースクリニック茨木</span
+                    ><span class="clinic-copy"
+                      >わたしを大切に。<br />その一歩を、<br /><em
+                        >いっしょに。</em
+                      ></span
+                    >
+                  </div>
+                  <span class="visual-arrow" aria-hidden="true">↗</span>
+                </div>
+                <div class="work-meta">
+                  <span>ホームページ制作 / デザイン</span
+                  ><span class="project-status">公開済み</span>
+                </div>
+                <h4>
+                  愛和レディース&#8203;クリニック茨木 <span aria-hidden="true">↗</span>
+                </h4>
+                <p>
+                  <span class="phrase">やさしい空気感と、</span
+                  ><span class="phrase">迷わず読める情報設計。</span>
+                </p></a
+              >
+            </div>
+          </section>
+          <section class="work-category" aria-labelledby="app-work-title">
+            <div class="work-category-heading reveal">
+              <h3 id="app-work-title">アプリ開発</h3>
+              <span class="work-category-label">APP DEVELOPMENT</span>
+            </div>
+            <article class="product-feature reveal" id="product">
+              <div class="product-feature-copy">
+                <p class="eyebrow">自社開発 / スマートフォンアプリ</p>
+                <div class="app-heading">
+                  <img
+                    src="janlab/assets/app-icon.png"
+                    alt=""
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                  />
+                  <h4>雀ラボ</h4>
+                </div>
+                <p class="product-lead">
+                  <span class="phrase">対局に、</span
+                  ><span class="phrase">もっと集中を。</span>
+                </p>
+                <p>
+                  点数計算、対局管理、リアルタイム共有。<br />卓を囲む時間を、スマートフォンでもっと快適に。
+                </p>
+                <a class="button button-cream" href="janlab/"
+                  >雀ラボを詳しく見る <span aria-hidden="true">↗</span></a
+                ><span class="platform-note">iOS / Android</span>
+              </div>
+              <div class="product-feature-images">
+                <img
+                  src="janlab/assets/screen-01-realtime-sync.png"
+                  alt="雀ラボのオンライン対局管理：複数の端末で点数と進行をリアルタイムに共有"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                /><img
+                  src="janlab/assets/screen-03-statistics.png"
+                  alt="雀ラボの戦績分析画面"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+          </section>
+        </section>
       </div>
-    </div>
-  </section>
-
-  <!-- Service -->
-  <section class="section section--gray" id="service">
-    <div class="container">
-      <p class="section__label">Service</p>
-      <h2 class="section__title">事業内容</h2>
-      <div class="cards">
-        <div class="card">
-          <div class="card__icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="14" y="4" width="20" height="40" rx="3" stroke="currentColor" stroke-width="2.5"/>
-              <line x1="20" y1="8" x2="28" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-              <circle cx="24" cy="38" r="2" fill="currentColor"/>
-            </svg>
+      <section class="section services-section" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">02 / WHAT WE DO</p>
+              <h2>事業に合わせた、<br />5つのものづくり。</h2>
+            </div>
+            <p class="section-intro">
+              伝えること。使いやすいこと。<br />公開したあとも、役に立ち続けること。
+            </p>
           </div>
-          <h3 class="card__title">スマホアプリ開発</h3>
-          <p class="card__desc">iOS / Androidに対応したスマートフォンアプリを企画段階から開発・リリースまで一貫して手がけます。</p>
+          <article class="service-row reveal" id="service-website">
+            <span class="service-number">01</span>
+            <div class="service-title">
+              <span>WEB DESIGN & DEVELOPMENT</span>
+              <h3>ホームページ制作</h3>
+              <p class="service-price">
+                <span>初期費用</span><strong>0円</strong>
+              </p>
+            </div>
+            <div class="service-body">
+              <p>
+                お店や事業のホームページは、月額制の制作サービス「ページテーラー」でお作りします。お店のことを5つ書くだけで、無料のサンプルが通常、翌営業日までに届きます。
+              </p>
+              <p class="service-price-note">
+                サンプルを見てから、契約するかを決められます。料金とプランは、ページテーラーのサイトでご案内しています。
+              </p>
+              <ul class="tag-list">
+                <li>初期費用0円</li>
+                <li>月額制・縛りなし</li>
+                <li>無料サンプル</li>
+                <li>公開後の修正</li>
+              </ul>
+              <a
+                class="button button-white service-cta"
+                href="https://pagetailor.jp/"
+                target="_blank"
+                rel="noopener"
+                >ページテーラーを見る <span aria-hidden="true">↗</span
+                ><span class="sr-only">（新しいタブで開く）</span></a
+              >
+              <p class="service-contact-note">
+                予約の仕組みや会員ページなど、プランに収まらない内容は、<a
+                  href="#contact"
+                  >メールでご相談ください</a
+                >。
+              </p>
+            </div>
+          </article>
+          <article class="service-row reveal" id="service-app">
+            <span class="service-number">02</span>
+            <div class="service-title">
+              <span>APP DESIGN & DEVELOPMENT</span>
+              <h3>アプリ開発</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                使う場面から考え、触りたくなる体験へ。スマートフォンアプリの企画・設計・開発と、自社プロダクトの運営に取り組んでいます。
+              </p>
+              <ul class="tag-list">
+                <li>iOS / Android</li>
+                <li>UI設計</li>
+                <li>機能開発</li>
+                <li>継続的な改善</li>
+              </ul>
+              <a class="text-link" href="app/"
+                >アプリ開発について <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+          <article class="service-row reveal" id="service-game">
+            <span class="service-number">03</span>
+            <div class="service-title">
+              <span>GAME DEVELOPMENT</span>
+              <h3>ゲーム開発</h3>
+            </div>
+            <div class="service-body">
+              <p>ただいまゲームを開発中です。公開をお楽しみに。</p>
+              <ul class="tag-list">
+                <li>Coming Soon</li>
+                <li>開発中</li>
+              </ul>
+              <a class="text-link" href="game/"
+                >ゲーム開発について <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+          <article class="service-row reveal" id="service-ecommerce">
+            <span class="service-number">04</span>
+            <div class="service-title">
+              <span>E-COMMERCE</span>
+              <h3>ECサイト制作</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                商品の魅力が伝わり、購入まで迷わず進めるオンラインストアに。商品ページの見せ方から、決済・商品管理の仕組みまで、販売方法に合わせて設計します。
+              </p>
+              <ul class="tag-list">
+                <li>オンラインストア</li>
+                <li>商品ページ</li>
+                <li>決済連携</li>
+                <li>運用設計</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:support@poyokumalab.com?subject=ECサイト制作の相談"
+                >ECサイト制作を相談する <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
+          <article class="service-row reveal" id="service-system">
+            <span class="service-number">05</span>
+            <div class="service-title">
+              <span>SYSTEM DEVELOPMENT</span>
+              <h3>システム開発</h3>
+            </div>
+            <div class="service-body">
+              <p>
+                日々の作業を整理して、使いやすい仕組みに。業務用の管理画面やデータ管理、作業の自動化など、業務の流れに合わせたWebシステムを開発します。
+              </p>
+              <ul class="tag-list">
+                <li>業務システム</li>
+                <li>管理画面</li>
+                <li>データ管理</li>
+                <li>業務の自動化</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:support@poyokumalab.com?subject=システム開発の相談"
+                >システム開発を相談する <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </article>
         </div>
-        <div class="card">
-          <div class="card__icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="6" y="10" width="36" height="24" rx="3" stroke="currentColor" stroke-width="2.5"/>
-              <polyline points="14,22 20,17 26,22 32,17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="16" y1="38" x2="32" y2="38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-            </svg>
+      </section>
+      <div class="paper-surface paper-surface--quiet">
+        <section class="section container about-section" id="about">
+          <div class="reveal">
+            <p class="eyebrow">03 / ABOUT POYOKUMALAB</p>
+            <h2>見た目の、その先へ。</h2>
           </div>
-          <h3 class="card__title">UI/UXデザイン</h3>
-          <p class="card__desc">使いやすさと見た目の美しさを両立したUI/UXデザインで、ユーザーに愛されるアプリを目指します。</p>
-        </div>
-        <div class="card">
-          <div class="card__icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5"/>
-              <path d="M24 12v12l8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+          <div class="about-copy reveal">
+            <p class="large-copy">
+              <span class="phrase">「伝わる」と</span
+              ><span class="phrase">「使いやすい」を、</span
+              ><br />ひとつのデザインに。
+            </p>
+            <p>
+              PoyokumaLabは、ホームページ制作、アプリ開発、ゲーム開発、ECサイト制作、システム開発を手がける開発スタジオです。届けたい相手や使われる場面を考え、見た目と仕組みの両方からかたちにします。
+            </p>
+            <p>
+              つくって、使って、よりよくする。公開後の更新や改善まで見据えたものづくりを大切にしています。
+            </p>
+            <a class="text-link" href="#contact">PoyokumaLabに相談する </a>
           </div>
-          <h3 class="card__title">運用・アップデート</h3>
-          <p class="card__desc">リリース後もユーザーの声を反映し、継続的な改善とアップデートを行います。</p>
-        </div>
+        </section>
       </div>
-    </div>
-  </section>
-
-  <!-- Product -->
-  <section class="section" id="product">
-    <div class="container">
-      <p class="section__label">Product</p>
-      <h2 class="section__title">開発・運営中のアプリ</h2>
-      <a href="janlab/" class="product-card" target="_blank" rel="noopener noreferrer">
-        <img src="janlab/favicon.png" alt="" class="product-card__icon">
-        <div class="product-card__body">
-          <p class="product-card__tag">iOS / Android</p>
-          <h3 class="product-card__title">雀ラボ</h3>
-          <p class="product-card__desc">麻雀の点数計算、対局管理、オンラインでのリアルタイム同期、戦績分析までまとめて使えるスマートフォンアプリです。</p>
-        </div>
-        <span class="product-card__link">詳しく見る</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- Philosophy -->
-  <section class="section section--gray" id="philosophy">
-    <div class="container">
-      <p class="section__label">Philosophy</p>
-      <h2 class="section__title">大切にしていること</h2>
-      <div class="philosophy__list">
-        <div class="philosophy__item">
-          <span class="philosophy__num">01</span>
+      <section class="contact-section" id="contact">
+        <div class="container contact-layout">
           <div>
-            <h3 class="philosophy__heading">シンプルであること</h3>
-            <p class="philosophy__text">複雑な機能よりも、直感的に使えるシンプルな体験を。余計なものを削ぎ落とし、本当に必要な価値を届けます。</p>
+            <p class="eyebrow">LET’S MAKE SOMETHING GOOD.</p>
+            <h2>まだ、アイデアの<br />途中でも。</h2>
+            <p>つくりたいもの、変えたいこと。<br />まずはお聞かせください。</p>
+          </div>
+          <div class="contact-actions">
+            <a
+              class="button button-white"
+              href="mailto:support@poyokumalab.com?subject=制作・開発の相談"
+              >メールで相談する <span aria-hidden="true">↗</span></a
+            ><a class="contact-address" href="mailto:support@poyokumalab.com"
+              >support@poyokumalab.com</a
+            ><a class="support-link" href="janlab/#support"
+              >雀ラボのサポートはこちら →</a
+            >
           </div>
         </div>
-        <div class="philosophy__item">
-          <span class="philosophy__num">02</span>
-          <div>
-            <h3 class="philosophy__heading">ユーザー目線</h3>
-            <p class="philosophy__text">開発者の都合ではなく、使う人の気持ちを第一に考えます。日常に自然と溶け込むアプリを目指しています。</p>
-          </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a class="brand" href="./"
+            ><img
+              src="footerlogo.png"
+              alt="PoyokumaLab"
+              width="420"
+              height="80"
+              loading="lazy"
+          /></a>
+          <nav aria-label="フッターナビゲーション">
+            <a href="#service-website">ホームページ制作</a
+            ><a href="app/">アプリ開発</a
+            ><a href="game/">ゲーム開発</a><a href="#contact">お問い合わせ</a>
+          </nav>
         </div>
-        <div class="philosophy__item">
-          <span class="philosophy__num">03</span>
-          <div>
-            <h3 class="philosophy__heading">小さく、素早く</h3>
-            <p class="philosophy__text">個人の機動力を活かし、素早くプロトタイプを作り、フィードバックを反映しながら磨き上げます。</p>
-          </div>
+        <div class="footer-bottom">
+          <span>WEB DESIGN & APP DEVELOPMENT</span
+          ><small>© 2026 Poyokuma-Lab</small>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section section--dark" id="contact">
-    <div class="container">
-      <p class="section__label section__label--light">Contact</p>
-      <h2 class="section__title section__title--light">お問い合わせ</h2>
-      <p class="contact__desc">アプリに関するご意見・ご感想は、<br class="pc-only">下記メールアドレスよりお気軽にお寄せください。</p>
-      <a href="mailto:support@poyokumalab.com" class="btn btn--outline">support@poyokumalab.com</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__logo">
-        <img src="footerlogo.png" alt="Poyokuma-Lab" class="footer__logo-img">
-      </div>
-      <p class="footer__copy">&copy; 2026 Poyokuma-Lab. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    </footer>
+    <script src="script.js?v=20261202-1" defer></script>
+    <script src="hero.js?v=20260925-5" defer></script>
+  </body>
 </html>
